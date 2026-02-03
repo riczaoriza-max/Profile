@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil Neon</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="bg-image"></div>
+      <div class="bg-overlay"></div>
+      <div class="orb orb--one"></div>
+      <div class="orb orb--two"></div>
+      <div class="orb orb--three"></div>
+      <div class="grid"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="brand">@teu_utilizador</div>
+      <nav class="nav">
+        <a href="#links">Links</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#music">Música</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button">Modo Aurora</button>
+    </header>
+
+    <main class="page">
+      <section class="hero" id="topo">
+        <div class="hero-card">
+          <div class="avatar" aria-hidden="true">
+            <span>★</span>
+          </div>
+          <div>
+            <p class="badge">guns.lol vibe · 2024</p>
+            <h1>o meu spot digital</h1>
+            <p class="subtitle">
+              Links, musica top e cenas que curtem. Podes editar tudo e tornar a
+              tua vibe única.
+            </p>
+            <div class="hero-actions">
+              <button class="primary" type="button" id="copy-link">Copiar link</button>
+              <button class="ghost" type="button" id="random-quote">Mood boost</button>
+            </div>
+          </div>
+        </div>
+        <div class="stats">
+          <div>
+            <span class="stat-label">Seguidores</span>
+            <strong>128K</strong>
+          </div>
+          <div>
+            <span class="stat-label">Streams</span>
+            <strong>4.9M</strong>
+          </div>
+          <div>
+            <span class="stat-label">Projetos</span>
+            <strong>18</strong>
+          </div>
+          <div>
+            <span class="stat-label">Hora local</span>
+            <strong id="live-clock">00:00</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="links" id="links" aria-label="Links principais">
+        <div class="section-title">
+          <h2>Perfis principais</h2>
+          <p>Os links que toda a gente quer encontrar.</p>
+        </div>
+        <div class="link-grid">
+          <a class="link-card" href="https://instagram.com/teu_utilizador" target="_blank" rel="noreferrer">
+            <span>Instagram</span>
+            <small>@teu_utilizador</small>
+          </a>
+          <a class="link-card" href="https://tiktok.com/@teu_utilizador" target="_blank" rel="noreferrer">
+            <span>TikTok</span>
+            <small>@teu_utilizador</small>
+          </a>
+          <a class="link-card" href="https://twitter.com/teu_utilizador" target="_blank" rel="noreferrer">
+            <span>X / Twitter</span>
+            <small>@teu_utilizador</small>
+          </a>
+          <a class="link-card" href="https://github.com/teu_utilizador" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <small>@teu_utilizador</small>
+          </a>
+          <a class="link-card" href="https://www.youtube.com" target="_blank" rel="noreferrer">
+            <span>YouTube</span>
+            <small>clipes + vlogs</small>
+          </a>
+          <a class="link-card" href="https://www.twitch.tv" target="_blank" rel="noreferrer">
+            <span>Twitch</span>
+            <small>lives noturnas</small>
+          </a>
+        </div>
+      </section>
+
+      <section class="highlights" id="highlights">
+        <div class="section-title">
+          <h2>Highlights</h2>
+          <p>Mix de skills, setups e releases.</p>
+        </div>
+        <div class="highlight-grid">
+          <article class="highlight-card">
+            <h3>Setup do quarto</h3>
+            <p>Luzes RGB, dual monitor e ambiente chill. Partilho tudo no insta.</p>
+            <div class="tags">
+              <span>#RGB</span>
+              <span>#studio</span>
+              <span>#neon</span>
+            </div>
+          </article>
+          <article class="highlight-card">
+            <h3>Mixes semanais</h3>
+            <p>Set de beats novos, trap e phonk. Sempre a bombar.</p>
+            <div class="tags">
+              <span>#beats</span>
+              <span>#phonk</span>
+              <span>#hiphop</span>
+            </div>
+          </article>
+          <article class="highlight-card">
+            <h3>Projetos em curso</h3>
+            <p>Websites, visuais 3D e merch em produção.</p>
+            <div class="tags">
+              <span>#web</span>
+              <span>#3D</span>
+              <span>#merch</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="split">
+        <div class="about">
+          <h2>Sobre mim</h2>
+          <p>
+            Curto moda, tech e musica. Esta página é o meu hub pessoal com tudo o
+            que lanço. Mete aqui a tua bio e troca as cores se quiseres.
+          </p>
+          <div class="timeline">
+            <div>
+              <span>2022</span>
+              <p>Primeiro EP viral</p>
+            </div>
+            <div>
+              <span>2023</span>
+              <p>Tour pelas principais cidades</p>
+            </div>
+            <div>
+              <span>2024</span>
+              <p>Lançamento do próximo álbum</p>
+            </div>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <h3>Quick profile</h3>
+          <ul>
+            <li><strong>Local:</strong> Lisboa</li>
+            <li><strong>Estilo:</strong> Trap · Phonk · Hyperpop</li>
+            <li><strong>Contacto:</strong> dm aberto</li>
+          </ul>
+          <button class="primary" type="button">Marcar collab</button>
+        </aside>
+      </section>
+
+      <section class="music" id="music">
+        <div>
+          <h2>Som a bombar</h2>
+          <p id="now-playing">Rap Night Flow · Beat</p>
+        </div>
+        <div class="music-controls">
+          <button id="play-music" type="button">Tocar</button>
+          <label class="volume">
+            Volume
+            <input id="volume" type="range" min="0" max="1" step="0.05" value="0.6" />
+          </label>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Mensagem">
+        <div class="marquee-track">
+          <span>links novos · collabs abertas · drops semanais ·</span>
+          <span>links novos · collabs abertas · drops semanais ·</span>
+          <span>links novos · collabs abertas · drops semanais ·</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>feito com brilho neon ✨</span>
+      <span id="quote">"Hoje é dia de vibe boa."</span>
+    </footer>
+
+    <audio id="bg-music" preload="metadata">
+      <source
+        src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_19bc2c6e3b.mp3?filename=hip-hop-ambient-121895.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
